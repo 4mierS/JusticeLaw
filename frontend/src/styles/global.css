@@ -1,0 +1,25 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-padding-top: var(--nav-h); }
+html.lenis, html.lenis body { height: auto; }
+body { margin: 0; background: var(--obsidian); color: var(--white); font-family: var(--font-sans); line-height: 1.6; overflow-x: hidden; }
+h1, h2, h3, h4 { font-family: var(--font-serif); font-weight: 600; line-height: 1.1; margin: 0 0 var(--space-2); }
+h1 { font-size: clamp(2.6rem, 7vw, 5.5rem); }
+h2 { font-size: clamp(2rem, 4vw, 3rem); text-align: center; margin-bottom: var(--space-4); }
+a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.container { width: min(1200px, 92%); margin-inline: auto; }
+.muted { color: var(--gray); }
+.eyebrow { color: var(--gold); letter-spacing: 0.2em; text-transform: uppercase; font-size: 0.8rem; }
+.lead { color: var(--gray); font-size: 1.15rem; max-width: 560px; }
+.section { padding-block: var(--space-5); }
+.section--navy { background: var(--navy); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0.7rem 1.5rem; border-radius: var(--radius); font-weight: 600; transition: transform .2s, box-shadow .2s, background .2s; }
+.btn:hover { transform: translateY(-2px); }
+.btn--gold { background: linear-gradient(135deg, var(--gold-light), var(--gold)); color: var(--obsidian); }
+.btn--gold:hover { box-shadow: 0 8px 24px rgba(214, 165, 68, 0.35); }
+.btn--ghost { border: 1px solid var(--gold); color: var(--gold-light); }
+.btn--ghost:hover { background: rgba(214, 165, 68, 0.1); }
+.card { background: var(--navy-2); border: 1px solid var(--line); border-radius: var(--radius); padding: var(--space-3); box-shadow: var(--shadow); }
+.logo { display: inline-flex; align-items: center; gap: 0.5rem; font-family: var(--font-serif); font-size: 1.6rem; color: var(--gold-light); }
+.logo b { color: var(--white); font-weight: 600; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }

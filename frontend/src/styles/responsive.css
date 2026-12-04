@@ -1,0 +1,20 @@
+/* Breakpoints: 1024, 768, 480. */
+@media (max-width: 1024px) {
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+  .trust-grid, .process { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 860px) {
+  .nav__toggle { display: inline-flex; align-items: center; justify-content: center; }
+  .nav__links { position: fixed; inset: var(--nav-h) 0 0 0; flex-direction: column; align-items: flex-start; padding: var(--space-3); background: var(--obsidian); transform: translateX(100%); transition: transform .3s; overflow-y: auto; }
+  .nav__links.is-open { transform: none; }
+  .dropdown__menu { position: static; opacity: 1; visibility: visible; transform: none; border: 0; padding-left: var(--space-2); }
+}
+@media (max-width: 600px) {
+  .services-grid, .trust-grid, .process { grid-template-columns: 1fr; }
+  .section { padding-block: var(--space-4); }
+}
+@media (max-width: 900px) {
+  .dash { grid-template-columns: 1fr; } .dash__side { position: static; }
+  .two-col { grid-template-columns: 1fr; }
+  .row-card { flex-direction: column; align-items: flex-start; }
+}

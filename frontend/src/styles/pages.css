@@ -1,0 +1,17 @@
+/* Public inner pages. */
+.page-header { padding: var(--space-5) 0 var(--space-4); background: radial-gradient(ellipse at 80% 0%, rgba(214,165,68,.14), transparent 60%), linear-gradient(180deg, var(--navy), var(--obsidian)); border-bottom: 1px solid var(--line); }
+.page-header h1 { font-size: clamp(2.2rem, 5vw, 4rem); }
+h2.left { text-align: left; }
+.narrow { max-width: 760px; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); align-items: center; }
+.stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-2); }
+.stats div { border: 1px solid var(--line); border-radius: var(--radius); padding: var(--space-3); display: flex; flex-direction: column; background: var(--navy-2); }
+.stats strong { font-family: var(--font-serif); font-size: 2.4rem; color: var(--gold); line-height: 1; }
+.stats span { color: var(--gray); font-size: .9rem; }
+.row-card { display: flex; align-items: center; gap: var(--space-3); }
+.row-card > div { flex: 1; } .row-card svg { color: var(--gold); flex: none; }
+.checks { padding-left: 1.2rem; color: var(--gray); } .checks li { margin-bottom: .4rem; }
+.gold { color: var(--gold-light); }
+.cta { text-align: center; background: linear-gradient(135deg, rgba(214,165,68,.18), transparent), var(--navy); border-block: 1px solid var(--line); }
+.quote { font-family: var(--font-serif); font-size: 1.4rem; }
+code { background: var(--navy-2); padding: .1rem .4rem; border-radius: 4px; }
